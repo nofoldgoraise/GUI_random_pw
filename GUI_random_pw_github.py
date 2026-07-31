@@ -66,7 +66,7 @@ def make_password(event = None): # 암호 생성 함수
       show_pw_entry.delete(0, "end")
       show_pw_entry.config(fg = "black")
       show_pw_entry.insert(0, result)
-      info_label.config(text = str(pw_len) + "자리 암호 생성 완료")
+      info_label.config(text = str(pw_len) + "자리 암호 생성 완료", fg = "blue")
     elif pw_len < 1: # 1 미만이면 실행X
       info_label.config(text = "정수만 입력가능합니다.", fg = error_msg_color)
     elif pw_len > 100: # 100 초과면 실행X
