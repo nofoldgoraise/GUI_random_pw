@@ -6,7 +6,14 @@ Python `tkinter`로 만든 GUI 기반 랜덤 비밀번호 생성기입니다.
 ## 스크린샷
 
 <img width="394" height="225" alt="image" src="https://github.com/user-attachments/assets/1d9c44ea-1af2-452d-9e06-ec6509a20e98" />
-<img width="392" height="220" alt="image" src="https://github.com/user-attachments/assets/b02948f4-34d2-4558-8568-eb99a8297c8f" />
+<img width="394" height="226" alt="image" src="https://github.com/user-attachments/assets/8ca5a257-ae39-424a-96e4-178e4d7c103f" />
+<img width="394" height="223" alt="image" src="https://github.com/user-attachments/assets/6b9b8c1d-ce39-4a92-b9f5-4043a58181e9" />
+<img width="394" height="221" alt="image" src="https://github.com/user-attachments/assets/415c9c40-e35c-432e-8539-5953cdc6b5fc" />
+<img width="394" height="221" alt="image" src="https://github.com/user-attachments/assets/2cb7ef4d-70cb-4e15-b1ba-474cbdc822b3" />
+
+
+
+
 
 
 ## 주요 기능
